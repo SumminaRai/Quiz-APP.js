@@ -22,7 +22,7 @@ A browser-based quiz app built with vanilla JavaScript.
 3. No installation needed
 
 ## Live Demo
-
+https://github.com/SumminaRai/Quiz-APP.js.git
 
 ## Tech Stack
 HTML · CSS · Vanilla JavaScript
